@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ershad Elmaco | High-Retention Video Editor</title>
+    <meta name="description" content="Portfolio of Ershad Elmaco. Specializing in high-retention VSLs, AI Ecommerce Meta Ads, UGC, and viral short-form content.">
+    <meta name="theme-color" content="#030305">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ershad Elmaco | High-Retention Video Editor">
+    <meta property="og:description" content="Converting passive scrollers into high-value clients and obsessed audiences through dynamic VSLs, AI UGC ads, and viral short-form editing.">
+    <meta property="og:image" content="assets/og-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ershad Elmaco | High-Retention Video Editor">
+    <meta name="twitter:description" content="High-retention VSLs, AI Ecommerce Meta Ads, UGC &amp; viral short-form editing portfolio.">
+    <meta name="twitter:image" content="assets/og-preview.png">
+
+    <!-- Preload Hero Poster for Fast LCP -->
+    <link rel="preload" as="image" href="assets/media/showreel-poster.jpg">
+
+    <!-- Google Fonts (Inter + Space Grotesk) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- Zero-Build Pre-Compiled Liquid Glass Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Deferred External & Modular Scripts (Non-Blocking First Paint) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/webgl-shards.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="https://www.youtube.com/iframe_api" async></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Layer -2: Silky Luxury Fluid Background -->
+    <div id="luxury-bg" aria-hidden="true"></div>
+
+    <!-- Layer -1: Instanced WebGL Broken Glass Shards -->
+    <div id="webgl-bg" aria-hidden="true"></div>
+
+    <!-- Local file:// Protocol Notice -->
+    <div id="protocol-warning" class="hidden" role="status">
+        Running via local file protocol. Some YouTube embeds may throw Error 150. Use a local HTTP server for testing.
+    </div>
+
+    <!-- Floating Liquid Glass Navigation Capsule -->
+    <header>
+        <nav class="site-nav" aria-label="Primary navigation">
+            <div class="nav-float">
+                <div class="glass-panel site-nav__inner">
+                    <a href="#hero-viewport" class="site-nav__brand">ERSHAD<span class="text-gold">.</span></a>
+                    <div class="site-nav__links">
+                        <a href="#campaign-focus" class="nav-link">Work</a>
+                        <a href="#services" class="nav-link">Services</a>
+                        <a href="#contact" class="nav-link">Contact</a>
+                        <button type="button" id="nav-archives-btn" class="nav-archives-btn">Archives</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section with GSAP Pin-and-Scale -->
+        <section id="hero-viewport" aria-label="Showreel introduction">
+            <div id="hero-sizzle-container">
+                <div class="hero-vignette" aria-hidden="true"></div>
+                <video
+                    id="hero-video-loop"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    poster="assets/media/showreel-poster.jpg"
+                    aria-hidden="true">
+                    <source src="assets/media/showreel.mp4" type="video/mp4">
+                </video>
+
+                <div class="hero-text">
+                    <div class="hero-availability">
+                        <span class="pulse-dot pulse-dot--green" aria-hidden="true"></span>
+                        <span>Available for New Projects</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Turn Viewers Into <br>
+                        <span class="hero-title__accent">Obsessed Fans.</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Retention Editor &amp; Visual Storyteller. Converting passive scrollers into high-value clients and obsessed audiences through dynamic VSLs, UGC ads, and cinematic commercial editing.
+                    </p>
+                    <button type="button" id="hero-scroll-btn" class="hero-scroll-btn">
+                        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="6" y="3" width="12" height="18" rx="6"></rect>
+                            <line x1="12" y1="7" x2="12" y2="11"></line>
+                        </svg>
+                        <span>Scroll to Enter Cinema</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Signature Scroll Morph: Creative Brief.pdf -> Meta Ad -> 3 Staggered Hook Variations -->
+        <section id="creative-pipeline" aria-labelledby="pipeline-heading">
+            <div class="container container--narrow">
+                <div class="pipeline-header">
+                    <div class="status-pill">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        <span>Direct-Response Production System</span>
+                    </div>
+                    <h2 id="pipeline-heading" class="section-title">One Creative Brief. Three Scroll-Stopping Variations.</h2>
+                    <p class="section-subtitle">
+                        Scroll to see how a raw brief transforms into a modular Meta Ad testing batch—with staggered hook variations engineered to beat ad fatigue.
+                    </p>
+
+                    <!-- Scroll Phase Progress Indicator -->
+                    <div class="pipeline-phases" aria-hidden="true">
+                        <span class="pipeline-phase-pill is-active" data-phase="1">01 &middot; Creative_Brief.pdf</span>
+                        <span class="pipeline-phase-arrow">&rarr;</span>
+                        <span class="pipeline-phase-pill" data-phase="2">02 &middot; Master Meta Ad</span>
+                        <span class="pipeline-phase-arrow">&rarr;</span>
+                        <span class="pipeline-phase-pill" data-phase="3">03 &middot; 3-Hook Split Test</span>
+                    </div>
+                </div>
+
+                <!-- Pinned Morph Stage -->
+                <div id="brief-stage" class="brief-stage">
+                    <!-- Phase 1: Floating Liquid Glass Creative Brief PDF -->
+                    <div id="brief-pdf-card" class="glass-panel brief-pdf-card" aria-label="Sample Creative Brief PDF document">
+                        <div class="brief-pdf__topbar">
+                            <div class="brief-pdf__file">
+                                <span class="brief-pdf__badge">PDF</span>
+                                <span class="brief-pdf__name">CREATIVE_BRIEF_META_Q4.pdf</span>
+                            </div>
+                            <span class="brief-pdf__tag">3 VARIATIONS</span>
+                        </div>
+
+                        <div class="brief-pdf__meta">
+                            <span><strong>Format:</strong> 9:16 DTC Meta Reels</span>
+                            <span><strong>Goal:</strong> Hook Rate &amp; Lower CPA</span>
+                        </div>
+
+                        <div class="brief-pdf__rows">
+                            <div class="brief-pdf__row" data-brief-row="0">
+                                <span class="brief-pdf__step">01</span>
+                                <div>
+                                    <div class="brief-pdf__row-title">3D Pixar Character Story (Hook 01)</div>
+                                    <div class="brief-pdf__row-desc">Stop cold scrollers with a stylized Pixar-inspired vet clinic narrative.</div>
+                                </div>
+                            </div>
+                            <div class="brief-pdf__row" data-brief-row="1">
+                                <span class="brief-pdf__step">02</span>
+                                <div>
+                                    <div class="brief-pdf__row-title">X-Ray Anatomy + AI Avatar (Hook 02)</div>
+                                    <div class="brief-pdf__row-desc">Visualize the internal mechanism with greenscreen expert sync &amp; bold captions.</div>
+                                </div>
+                            </div>
+                            <div class="brief-pdf__row" data-brief-row="2">
+                                <span class="brief-pdf__step">03</span>
+                                <div>
+                                    <div class="brief-pdf__row-title">Zack-Style Viral 3D Explainer (Hook 03)</div>
+                                    <div class="brief-pdf__row-desc">Leverage viral Shorts edutainment pacing to hold attention through the CTA.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="brief-pdf__footer">
+                            <span class="brief-pdf__status">
+                                <span class="pulse-dot pulse-dot--green" aria-hidden="true"></span>
+                                <span>Ready for Modular Split Export</span>
+                            </span>
+                            <span class="brief-pdf__mono">v2.4 &middot; 9:16</span>
+                        </div>
+                    </div>
+
+                    <!-- Phase 2 & 3: Master Meta Ad -> 3 Staggered Variations (Relay Spotlight) -->
+                    <div id="brief-variations-stage" class="brief-variations-stage" aria-label="Three staggered Meta Ad hook variations">
+                        <!-- Rendered dynamically from PORTFOLIO_DATA.briefVariations -->
+                    </div>
+                </div>
+
+                <!-- Interactive Relay Spotlight Controls (Desktop & Mobile) -->
+                <div id="pipeline-controls" class="pipeline-controls" role="tablist" aria-label="Select active hook variation spotlight">
+                    <!-- Rendered dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Campaign Focus Gateway -->
+        <section id="campaign-focus" aria-labelledby="campaign-focus-heading">
+            <div class="container container--narrow">
+                <div class="section-header">
+                    <div class="status-pill">
+                        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"></path>
+                            <path d="M12 12l8-4.5"></path>
+                            <path d="M12 12v9"></path>
+                            <path d="M12 12L4 7.5"></path>
+                        </svg>
+                        <span>Specialized Production Tracks</span>
+                    </div>
+                    <h2 id="campaign-focus-heading" class="section-title">Choose Your Campaign Focus</h2>
+                    <p class="section-subtitle">
+                        Select a dedicated editing pipeline engineered for direct-response conversions or viral social engagement.
+                    </p>
+                </div>
+
+                <!-- Dual Liquid Glass Gateway Cards -->
+                <div class="gateway-grid">
+                    <!-- Track 1: A.I Ecommerce Meta Ads -->
+                    <div class="focus-card-float focus-card-float--ecom">
+                        <button
+                            type="button"
+                            id="track-ecom"
+                            class="focus-card focus-card--active"
+                            data-track="ecom"
+                            data-track-number="Track 01"
+                            aria-pressed="true">
+                            <div class="focus-card__top">
+                                <span class="status-pill">
+                                    <span class="pulse-dot" aria-hidden="true"></span>
+                                    <span>Conversion Engine</span>
+                                </span>
+                                <span class="focus-card__track-label" data-track-status>Active Track</span>
+                            </div>
+
+                            <div class="focus-card__body">
+                                <h3 class="focus-card__title">A.I Ecommerce Meta Ads</h3>
+                                <p class="focus-card__desc">
+                                    High-converting AI UGC ads, kinetic voiceover + B-roll systems, photorealistic greenscreen AI avatars, and hyper-stylized 3D Pixar &amp; claymation creative engines.
+                                </p>
+                            </div>
+
+                            <div class="focus-card__footer">
+                                <span class="focus-card__count">
+                                    <span class="gold-dot" aria-hidden="true"></span>
+                                    <span>16 AI Production Formats</span>
+                                </span>
+                                <span class="focus-card__cta">
+                                    <span>Explore Track</span>
+                                    <svg class="icon-svg focus-card__arrow" viewBox="0 0 24 24" aria-hidden="true">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </span>
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Track 2: Reels, Social Media & Meta Ads -->
+                    <div class="focus-card-float focus-card-float--social">
+                        <button
+                            type="button"
+                            id="track-social"
+                            class="focus-card"
+                            data-track="social"
+                            data-track-number="Track 02"
+                            aria-pressed="false">
+                            <div class="focus-card__top">
+                                <span class="status-pill">
+                                    <span class="pulse-dot" aria-hidden="true"></span>
+                                    <span>Viral Velocity</span>
+                                </span>
+                                <span class="focus-card__track-label" data-track-status>Track 02</span>
+                            </div>
+
+                            <div class="focus-card__body">
+                                <h3 class="focus-card__title">Reels, Social Media &amp; Meta Ads</h3>
+                                <p class="focus-card__desc">
+                                    Cinematic speed ramps, executive talking head retention edits, luxury real estate walkthroughs, and institutional corporate showcases.
+                                </p>
+                            </div>
+
+                            <div class="focus-card__footer">
+                                <span class="focus-card__count">
+                                    <span class="gold-dot" aria-hidden="true"></span>
+                                    <span>10 High-Impact Formats</span>
+                                </span>
+                                <span class="focus-card__cta">
+                                    <span>Explore Track</span>
+                                    <svg class="icon-svg focus-card__arrow" viewBox="0 0 24 24" aria-hidden="true">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Bento Showcase (Poster-First + Single Desktop Hover Preview) -->
+        <section id="showcase-section" aria-labelledby="showcase-track-title">
+            <div class="container">
+                <div class="showcase-header-float">
+                    <div id="showcase-header-glass" class="glass-panel showcase-header">
+                        <div>
+                            <button type="button" id="back-to-focus-btn" class="apple-glass-pill switch-track-btn">
+                                <svg class="icon-svg text-gold" viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="17 1 21 5 17 9"></polyline>
+                                    <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                                    <polyline points="7 23 3 19 7 15"></polyline>
+                                    <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+                                </svg>
+                                <span id="switch-track-label" class="text-gold">Switch to Reels &amp; Social Media (10)</span>
+                            </button>
+                            <h2 id="showcase-track-title" class="showcase-header__title">
+                                A.I Ecommerce <span class="text-gold">&amp;</span> Meta Ads Pipeline
+                            </h2>
+                        </div>
+                        <p class="showcase-header__hint">
+                            Hover any card on desktop for a live silent preview, or click to launch the full Theatre Lightbox with audio and timeline controls.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Niche & Marketing Angle Filter Bar -->
+                <div id="bento-filter-bar" class="bento-filter-bar" role="tablist" aria-label="Filter videos by niche or marketing angle"></div>
+
+                <!-- Dynamically Populated Accessible Bento Grid -->
+                <div id="bento-grid-target" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- Partnered Brands Dual-Row Seamless Marquee -->
+        <section id="brand-ticker" aria-label="Partnered brands">
+            <div class="container">
+                <div class="ticker-card-float">
+                    <div class="glass-panel ticker-shell">
+                        <div class="ticker-header">
+                            <span class="status-pill">
+                                <span class="pulse-dot" aria-hidden="true"></span>
+                                <span>Partnered Brands</span>
+                            </span>
+                        </div>
+
+                        <div class="ticker-viewport">
+                            <div class="ticker-fade ticker-fade--left" aria-hidden="true"></div>
+                            <div class="ticker-fade ticker-fade--right" aria-hidden="true"></div>
+
+                            <!-- Top Row Track (5 Brands) -->
+                            <div class="ticker-row">
+                                <div class="ticker-track ticker-track--top">
+                                    <div class="ticker-group">
+                                        <div class="brand-tile" title="Advanced Support Pillow">
+                                            <img src="assets/brands/advanced-support-pillow.png" alt="Advanced Support Pillow" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile" title="CapsaCare Pain Relief Cream">
+                                            <img src="assets/brands/capsacare.png" alt="CapsaCare Pain Relief Cream" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile" title="VivaCuerpo">
+                                            <img src="assets/brands/vivacuerpo.png" alt="VivaCuerpo" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile" title="Super Wipes">
+                                            <img src="assets/brands/super-wipes.png" alt="Super Wipes" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile" title="MAIA Ceremonial Cacao">
+                                            <picture>
+                                                <source srcset="assets/brands/maia-cacao.webp" type="image/webp">
+                                                <img src="assets/brands/maia-cacao.png" alt="MAIA Ceremonial Cacao" loading="lazy" decoding="async">
+                                            </picture>
+                                        </div>
+                                    </div>
+
+                                    <!-- Seamless Duplicate Group (Hidden from Screen Readers) -->
+                                    <div class="ticker-group" aria-hidden="true">
+                                        <div class="brand-tile">
+                                            <img src="assets/brands/advanced-support-pillow.png" alt="" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile">
+                                            <img src="assets/brands/capsacare.png" alt="" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile">
+                                            <img src="assets/brands/vivacuerpo.png" alt="" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile">
+                                            <img src="assets/brands/super-wipes.png" alt="" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile">
+                                            <picture>
+                                                <source srcset="assets/brands/maia-cacao.webp" type="image/webp">
+                                                <img src="assets/brands/maia-cacao.png" alt="" loading="lazy" decoding="async">
+                                            </picture>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Row Track (4 Brands, Counter-Drifting Seamless Loop) -->
+                            <div class="ticker-row">
+                                <div class="ticker-track ticker-track--bottom">
+                                    <div class="ticker-group">
+                                        <div class="brand-tile" title="Mate Wunder">
+                                            <img src="assets/brands/mate-wunder.png" alt="Mate Wunder" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile" title="Super Bites">
+                                            <img src="assets/brands/super-bites.png" alt="Super Bites" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile" title="Violume">
+                                            <img src="assets/brands/violume.png" alt="Violume" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile" title="PetVora Chews">
+                                            <img src="assets/brands/petvora-chews.png" alt="PetVora Chews" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile" title="Advanced Support Pillow">
+                                            <img src="assets/brands/advanced-support-pillow.png" alt="Advanced Support Pillow" loading="lazy" decoding="async">
+                                        </div>
+                                    </div>
+
+                                    <!-- Seamless Duplicate Group (Hidden from Screen Readers) -->
+                                    <div class="ticker-group" aria-hidden="true">
+                                        <div class="brand-tile">
+                                            <img src="assets/brands/mate-wunder.png" alt="" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile">
+                                            <img src="assets/brands/super-bites.png" alt="" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile">
+                                            <img src="assets/brands/violume.png" alt="" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile">
+                                            <img src="assets/brands/petvora-chews.png" alt="" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="brand-tile">
+                                            <img src="assets/brands/advanced-support-pillow.png" alt="" loading="lazy" decoding="async">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services / Technical Stack -->
+        <section id="services" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="services-heading" class="section-title">Engineering Visuals</h2>
+                    <p class="section-subtitle">
+                        Precision creative toolstack engineered for retention metrics, hyper-realistic generation, and timeline mastery.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Card 1: Adobe Premiere Pro -->
+                    <div class="service-card-float service-float-1">
+                        <article class="glass-panel service-card">
+                            <div>
+                                <div class="service-card__head">
+                                    <svg class="service-card__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                                        <rect x="2" y="2" width="28" height="28" rx="6" fill="#0c071e" stroke="#4949FF" stroke-width="1.5"></rect>
+                                        <text x="16" y="20" fill="#9090FF" font-family="'Inter', sans-serif" font-weight="bold" font-size="13" text-anchor="middle">Pr</text>
+                                    </svg>
+                                    <h3 class="service-card__title">Adobe Premiere Pro</h3>
+                                </div>
+                                <p class="service-card__desc">
+                                    Advanced multi-cam synchronization, dynamic pacing, and precision timeline assembly for high-retention campaigns.
+                                </p>
+                            </div>
+                            <div class="service-card__meter">
+                                <div class="service-card__meter-row">
+                                    <span>Pacing &amp; Retention</span>
+                                    <span class="text-gold">99%</span>
+                                </div>
+                                <div class="skill-bar-track" role="progressbar" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100" aria-label="Pacing and Retention proficiency">
+                                    <div class="skill-bar-fill" data-skill-level="0.99"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Card 2: CapCut Desktop -->
+                    <div class="service-card-float service-float-2">
+                        <article class="glass-panel service-card">
+                            <div>
+                                <div class="service-card__head">
+                                    <img src="assets/icons/capcut.png" alt="CapCut Desktop" width="34" height="34" class="service-card__icon" loading="lazy" decoding="async">
+                                    <h3 class="service-card__title">CapCut Desktop</h3>
+                                </div>
+                                <p class="service-card__desc">
+                                    Rapid-turnaround short-form engineering, viral pacing mechanics, kinetic typography, and retention-optimized visual hooks.
+                                </p>
+                            </div>
+                            <div class="service-card__meter">
+                                <div class="service-card__meter-row">
+                                    <span>Workflow Velocity</span>
+                                    <span class="text-gold">95%</span>
+                                </div>
+                                <div class="skill-bar-track" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="Workflow Velocity proficiency">
+                                    <div class="skill-bar-fill" data-skill-level="0.95"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Card 3: Google Flow -->
+                    <div class="service-card-float service-float-3">
+                        <article class="glass-panel service-card">
+                            <div>
+                                <div class="service-card__head">
+                                    <img src="assets/icons/google-flow.png" alt="Google Flow" width="34" height="34" class="service-card__icon" loading="lazy" decoding="async">
+                                    <h3 class="service-card__title">Google Flow</h3>
+                                </div>
+                                <p class="service-card__desc">
+                                    Generative video production, visual flow automation, custom transition masks, and AI B-roll generation.
+                                </p>
+                            </div>
+                            <div class="service-card__meter">
+                                <div class="service-card__meter-row">
+                                    <span>AI Asset Generation</span>
+                                    <span class="text-gold">92%</span>
+                                </div>
+                                <div class="skill-bar-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="AI Asset Generation proficiency">
+                                    <div class="skill-bar-fill" data-skill-level="0.92"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Card 4: ElevenLabs -->
+                    <div class="service-card-float service-float-4">
+                        <article class="glass-panel service-card">
+                            <div>
+                                <div class="service-card__head">
+                                    <img src="assets/icons/elevenlabs.png" alt="ElevenLabs" width="34" height="34" class="service-card__icon service-card__icon--invert" loading="lazy" decoding="async">
+                                    <h3 class="service-card__title">ElevenLabs</h3>
+                                </div>
+                                <p class="service-card__desc">
+                                    Vocal synthesis &amp; high-retention VSL voiceovers with perfectly timed pacing.
+                                </p>
+                            </div>
+                            <div class="audio-wave-row">
+                                <span class="service-card__meter-row" style="margin-bottom:0;">
+                                    <span>Auditory Retention:&nbsp;</span><span class="text-gold">96%</span>
+                                </span>
+                                <div class="audio-wave-container" aria-hidden="true">
+                                    <div class="audio-bar" style="animation-delay: 0.1s;"></div>
+                                    <div class="audio-bar" style="animation-delay: 0.3s;"></div>
+                                    <div class="audio-bar" style="animation-delay: 0.5s;"></div>
+                                    <div class="audio-bar" style="animation-delay: 0.2s;"></div>
+                                    <div class="audio-bar" style="animation-delay: 0.4s;"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Card 5: HeyGen (Avatar 5) -->
+                    <div class="service-card-float service-float-5">
+                        <article class="glass-panel service-card">
+                            <div>
+                                <div class="service-card__head">
+                                    <img src="assets/icons/heygen.png" alt="HeyGen" width="34" height="34" class="service-card__icon" loading="lazy" decoding="async">
+                                    <h3 class="service-card__title">HeyGen (Avatar 5)</h3>
+                                </div>
+                                <p class="service-card__desc">
+                                    Photorealistic UGC realism, script segmentation for facial coherence, and batch hook testing.
+                                </p>
+                            </div>
+                            <div class="service-card__meter">
+                                <div class="service-card__meter-row">
+                                    <span>Facial Coherence &amp; Realism</span>
+                                    <span class="text-gold">95%</span>
+                                </div>
+                                <div class="skill-bar-track" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="Facial Coherence and Realism proficiency">
+                                    <div class="skill-bar-fill" data-skill-level="0.95"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Card 6: Higgsfield Cluster -->
+                    <div class="service-card-float service-float-6">
+                        <article class="glass-panel service-card">
+                            <div>
+                                <div class="service-card__head">
+                                    <picture>
+                                        <source srcset="assets/icons/higgsfield.webp" type="image/webp">
+                                        <img src="assets/icons/higgsfield.png" alt="Higgsfield Cluster" width="34" height="34" class="service-card__icon" loading="lazy" decoding="async">
+                                    </picture>
+                                    <h3 class="service-card__title">Higgsfield Cluster</h3>
+                                </div>
+                                <p class="service-card__desc">
+                                    Visual locking techniques to prevent morphing/hallucinations, maintaining high sequence fidelity.
+                                </p>
+                            </div>
+                            <div class="service-card__meter">
+                                <div class="service-card__meter-row">
+                                    <span>Sequence Fidelity</span>
+                                    <span class="text-gold">90%</span>
+                                </div>
+                                <div class="skill-bar-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Sequence Fidelity proficiency">
+                                    <div class="skill-bar-fill" data-skill-level="0.90"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="contact-card-float">
+                    <div class="glass-panel contact-card">
+                        <span class="status-pill">
+                            <span class="pulse-dot" aria-hidden="true"></span>
+                            <span>Direct Engagement</span>
+                        </span>
+
+                        <h2 id="contact-heading" class="contact-card__title">Ready to Scale?</h2>
+                        <p class="contact-card__desc">
+                            Ready to eliminate drop-off and scale your engagement? Let&rsquo;s engineer content that drives measurable conversions.
+                        </p>
+
+                        <div class="contact-card__cta-wrap">
+                            <a href="mailto:chipotletatad@gmail.com" class="apple-glass-cta">
+                                <svg class="icon-svg text-gold" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                                <span>chipotletatad@gmail.com</span>
+                            </a>
+                        </div>
+
+                        <div class="contact-card__links">
+                            <a href="https://v2.onlinejobs.ph/jobseekers/info/4524441" target="_blank" rel="noopener noreferrer" class="apple-glass-pill">
+                                <svg class="icon-svg text-gold" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                                    <circle cx="9" cy="10" r="2"></circle>
+                                    <path d="M15 8h2"></path>
+                                    <path d="M15 12h2"></path>
+                                    <path d="M7 16h10"></path>
+                                </svg>
+                                <span>OnlineJobs.ph Profile</span>
+                            </a>
+
+                            <a href="https://wa.me/639687358968" target="_blank" rel="noopener noreferrer" class="apple-glass-pill">
+                                <svg class="icon-svg text-gold" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                </svg>
+                                <span>WhatsApp: +63 968 735 8968</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="site-footer">
+                    &copy; <span id="copyright-year">2026</span> Ershad Elmaco. All Rights Reserved.
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <!-- Theatre Modal (Accessible Lightbox) -->
+    <div
+        id="theatre-modal"
+        class="modal-backdrop"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-text-left"
+        aria-hidden="true">
+        <button type="button" id="theatre-modal__close" class="modal-close-btn" aria-label="Close theatre mode">
+            <svg class="icon-svg" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+
+        <button
+            type="button"
+            id="theatre-unmute-btn"
+            class="hidden theatre-audio-btn theatre-audio-btn--unmuted"
+            aria-pressed="true"
+            aria-label="Mute video audio">
+            <span data-audio-dot class="pulse-dot" aria-hidden="true"></span>
+            <svg data-icon-muted class="icon-svg hidden" viewBox="0 0 24 24" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <line x1="23" y1="9" x2="17" y2="15"></line>
+                <line x1="17" y1="9" x2="23" y2="15"></line>
+            </svg>
+            <svg data-icon-unmuted class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <span data-audio-label>Volume ON</span>
+        </button>
+
+        <div class="theatre-stage">
+            <div id="modal-panel-left" class="glass-panel theatre-panel">
+                <span class="theatre-panel__kicker">Campaign Performance</span>
+                <h3 id="modal-text-left" class="theatre-panel__title"></h3>
+                <span id="modal-niche-tag" class="theatre-niche-pill"></span>
+                <p id="modal-metric-summary" class="theatre-panel__metric"></p>
+            </div>
+
+            <div id="theatre-modal__player-wrap" class="player--portrait">
+                <div id="theatre-player-loader">
+                    <div class="spinner" aria-hidden="true"></div>
+                    <span class="loader-label">Loading Stream...</span>
+                </div>
+                <div id="theatre-player-target"></div>
+            </div>
+
+            <div id="modal-panel-right" class="glass-panel theatre-panel theatre-panel--anatomy">
+                <span class="theatre-panel__kicker">3-Part Ad Anatomy</span>
+                <div class="anatomy-list">
+                    <div class="anatomy-row">
+                        <span class="anatomy-row__tag">0:00&ndash;0:03 &middot; Hook</span>
+                        <p id="anatomy-hook" class="anatomy-row__text"></p>
+                    </div>
+                    <div class="anatomy-row">
+                        <span class="anatomy-row__tag">0:03&ndash;0:15 &middot; Retention</span>
+                        <p id="anatomy-retention" class="anatomy-row__text"></p>
+                    </div>
+                    <div class="anatomy-row">
+                        <span class="anatomy-row__tag">Conversion Angle</span>
+                        <p id="anatomy-angle" class="anatomy-row__text"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Archives Modal (Accessible Dialog) -->
+    <div
+        id="archive-modal"
+        class="modal-backdrop"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="archive-modal-title"
+        aria-hidden="true">
+        <button type="button" id="archive-modal__close" class="modal-close-btn" aria-label="Close production archives">
+            <svg class="icon-svg" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+
+        <div class="glass-panel archive-dialog">
+            <div class="archive-dialog__header">
+                <h2 id="archive-modal-title" class="archive-dialog__title">Production Archives</h2>
+                <p class="archive-dialog__sub">Premium social productions and archive campaigns</p>
+            </div>
+
+            <div class="archive-list">
+                <a href="https://www.facebook.com/share/r/182sQFtGVW/" target="_blank" rel="noopener noreferrer" class="archive-item">
+                    <span class="archive-item__icon" aria-hidden="true">
+                        <svg class="icon-svg icon-svg--fill" viewBox="0 0 24 24" width="20" height="20">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path>
+                        </svg>
+                    </span>
+                    <div class="archive-item__content">
+                        <h3 class="archive-item__title">SCUAA Campus Interviews</h3>
+                        <p class="archive-item__meta">Facebook Archive Campaign</p>
+                    </div>
+                    <svg class="icon-svg archive-item__ext" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                </a>
+
+                <a href="https://www.facebook.com/share/r/16VDQCkc2d/" target="_blank" rel="noopener noreferrer" class="archive-item">
+                    <span class="archive-item__icon" aria-hidden="true">
+                        <svg class="icon-svg icon-svg--fill" viewBox="0 0 24 24" width="20" height="20">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path>
+                        </svg>
+                    </span>
+                    <div class="archive-item__content">
+                        <h3 class="archive-item__title">First Day of School SDE</h3>
+                        <p class="archive-item__meta">Facebook Archive Campaign</p>
+                    </div>
+                    <svg class="icon-svg archive-item__ext" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                </a>
+
+                <a href="https://www.facebook.com/share/r/1AWwct7AN1/" target="_blank" rel="noopener noreferrer" class="archive-item">
+                    <span class="archive-item__icon" aria-hidden="true">
+                        <svg class="icon-svg icon-svg--fill" viewBox="0 0 24 24" width="20" height="20">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path>
+                        </svg>
+                    </span>
+                    <div class="archive-item__content">
+                        <h3 class="archive-item__title">General Orientation SDE</h3>
+                        <p class="archive-item__meta">Facebook Archive Campaign</p>
+                    </div>
+                    <svg class="icon-svg archive-item__ext" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
